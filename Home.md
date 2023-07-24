@@ -1,6 +1,6 @@
 Destroy the barrels to find the opposite tank's detonator!
 
-Blue Tank Controls
+Blue Tank Controls </br>
 Move - (W, A, S, D)
 Fire - (TAB)
 Rotate Turret - (E, Q)
