@@ -1,3 +1,7 @@
+This project's focus was on object pools. Any object that requires multiple instances to be created and used are stored in an object pool. They are recycled during gameplay to be used multiple times. These objects are created at the start of the program and deleted at the end of the program.
+
+## Description
+
 Destroy the barrels to find the opposite tank's detonator!
 
 ## Controls
